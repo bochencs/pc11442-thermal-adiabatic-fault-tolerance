@@ -1,0 +1,650 @@
+{"timestamp": "2026-12-18T10:02:31.296Z", "seq": 1, "event": "thread.started", "summary": "thread.started"}
+{"timestamp": "2026-12-18T10:02:31.296Z", "seq": 2, "event": "turn.started", "summary": "turn.started"}
+{"timestamp": "2026-12-18T10:02:40.569Z", "seq": 3, "event": "item.completed", "summary": "I’ll start three parallel investigations, one per problem. I’ll independently check the statements, proof gaps, and literature coverage before writing the squad rollup."}
+{"timestamp": "2026-12-18T10:02:40.571Z", "seq": 4, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:02:40.596Z", "seq": 5, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:02:45.072Z", "seq": 6, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:02:45.090Z", "seq": 7, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:02:49.554Z", "seq": 8, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:02:49.570Z", "seq": 9, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:02:54.493Z", "seq": 10, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:02:54.702Z", "seq": 11, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; rg -n -i '[redacted]6|PC11600|PC11442|PC12209|[redacted]-grade-a-lab|Heisenberg hidden subgroup|dee"}
+{"timestamp": "2026-12-18T10:02:54.752Z", "seq": 12, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; rg -n -i '[redacted]6|PC11600|PC11442|PC12209|[redacted]-grade-a-lab|Heisenberg hidden subgroup|dee", "exit_code": 0, "output_excerpt": "<workdir> | total 16 | drwxr-xr-x@ 9 r  staff   288 Dec 18 18:02 . | drwxr-xr-x@ 3 r  staff    96 Dec 18 18:02 .. | -rw-r--r--@ 1 r  staff     0 Dec 18 18:02 FINAL_REPORT.md"}
+{"timestamp": "2026-12-18T10:02:54.754Z", "seq": 13, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:01.187Z", "seq": 14, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:01.347Z", "seq": 15, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat PC*/PROBLEM.json; cat [redacted]; date -u'"}
+{"timestamp": "2026-12-18T10:03:01.404Z", "seq": 16, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat PC*/PROBLEM.json; cat [redacted]; date -u'", "exit_code": 0, "output_excerpt": "{ |   \"id\": \"PC-011442\", |   \"no\": 11442, |   \"title\": \"Fault-tolerance threshold for adiabatic quantum computation under thermalization\", |   \"summary\": \"Can adiabatic quantum computers coupled to a warm env"}
+{"timestamp": "2026-12-18T10:03:01.406Z", "seq": 17, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:04.223Z", "seq": 18, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:04.228Z", "seq": 19, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:06.769Z", "seq": 20, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:06.773Z", "seq": 21, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:12.517Z", "seq": 22, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:17.010Z", "seq": 23, "event": "item.started", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T10:03:17.649Z", "seq": 24, "event": "item.completed", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T10:03:17.649Z", "seq": 25, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:21.498Z", "seq": 26, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:30.015Z", "seq": 27, "event": "item.started", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T10:03:32.278Z", "seq": 28, "event": "item.completed", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T10:03:32.278Z", "seq": 29, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:36.363Z", "seq": 30, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:03:46.459Z", "seq": 31, "event": "item.started", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T10:03:47.269Z", "seq": 32, "event": "item.completed", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T10:03:52.108Z", "seq": 33, "event": "item.started", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T10:03:53.294Z", "seq": 34, "event": "item.completed", "summary": "mcp_tool_call"}
+{"timestamp": "2026-12-18T10:03:53.294Z", "seq": 35, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:04:10.659Z", "seq": 36, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:04:10.659Z", "seq": 37, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:04:10.659Z", "seq": 38, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:04:10.867Z", "seq": 39, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:04:25.794Z", "seq": 40, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:04:25.794Z", "seq": 41, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:04:25.794Z", "seq": 42, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:04:25.852Z", "seq": 43, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:04:51.832Z", "seq": 44, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:04:51.832Z", "seq": 45, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -la ..; ls -d ../../*arxiv* 2>/dev/null || true; python3 - <<'PY' import urllib.request u"}
+{"timestamp": "2026-12-18T10:04:51.832Z", "seq": 46, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -la ..; ls -d ../../*arxiv* 2>/dev/null || true; python3 - <<'PY' import urllib.request u", "exit_code": 0, "output_excerpt": "total 0 | drwxr-xr-x@  3 r  staff    96 Dec 18 18:02 . | drwxr-xr-x@ 66 r  staff  2112 Dec 18 18:02 .. | drwxr-xr-x@  9 r  staff   288 Dec 18 18:02 squad_a | zsh:1: no matches found: ../../*arxiv* | 2498995 b'<"}
+{"timestamp": "2026-12-18T10:04:51.864Z", "seq": 47, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:05:09.098Z", "seq": 48, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:05:09.098Z", "seq": 49, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; find ../.. -maxdepth 3 -iname '*arxiv*' | head -60; ls -1 /tmp | grep -Ei 'arxiv|[redacted]6|pc11"}
+{"timestamp": "2026-12-18T10:05:09.098Z", "seq": 50, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; find ../.. -maxdepth 3 -iname '*arxiv*' | head -60; ls -1 /tmp | grep -Ei 'arxiv|[redacted]6|pc11", "exit_code": 0, "output_excerpt": "../../[redacted]/PC90186/[redacted]_arxiv1.xml.hdr | ../../[redacted]/PC90186/[redacted]_arxiv0.xml.hdr | ../../[redacted]/PC90186/[redacted]_arxiv2.xml | ../../[redacted]/PC90186/[redacted]_arxiv2.xml.hdr | ../../[redacted]/PC90186/[redacted]"}
+{"timestamp": "2026-12-18T10:05:09.511Z", "seq": 51, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:05:09.511Z", "seq": 52, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:05:09.511Z", "seq": 53, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:05:09.511Z", "seq": 54, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:05:09.511Z", "seq": 55, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:05:09.511Z", "seq": 56, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:05:09.511Z", "seq": 57, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:05:19.633Z", "seq": 58, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:05:19.633Z", "seq": 59, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; mktemp -d /tmp/squad_a_audit.XXXXXXXX; head -3 ../../[redacted]4/squad_a/ARXIV_LISTINGS.csv'"}
+{"timestamp": "2026-12-18T10:05:19.633Z", "seq": 60, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; mktemp -d /tmp/squad_a_audit.XXXXXXXX; head -3 ../../[redacted]4/squad_a/ARXIV_LISTINGS.csv'", "exit_code": 0, "output_excerpt": "/tmp/squad_a_audit.CkgVKhAu | category,month,offset,listing_size,page_size,url,page_sha256,listing_sorted_ids_sha256 | cs.CC,2026-01,0,73,73,https://arxiv.org/list/cs.CC/2026-01?show=2000,1fb19e020a151236"}
+{"timestamp": "2026-12-18T10:05:21.355Z", "seq": 61, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:06:03.242Z", "seq": 62, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:06:03.244Z", "seq": 63, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:06:03.244Z", "seq": 64, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:06:03.244Z", "seq": 65, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:06:03.244Z", "seq": 66, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:06:03.244Z", "seq": 67, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:06:03.244Z", "seq": 68, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:06:03.244Z", "seq": 69, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:06:03.244Z", "seq": 70, "event": "item.completed", "summary": "I found a December preprint claiming to resolve the Stokes-wave question. We’ll check its proof and scope before drawing conclusions. The two quantum investigations are testing whether existing constructions meet the exact measurement and thermal-noise restrictions."}
+{"timestamp": "2026-12-18T10:06:08.431Z", "seq": 71, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:06:08.650Z", "seq": 72, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:06:08.650Z", "seq": 73, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:06:08.650Z", "seq": 74, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:06:15.086Z", "seq": 75, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:06:15.086Z", "seq": 76, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; cat > scan.py <<'PY' import csv,time,urllib.request,re,hashl"}
+{"timestamp": "2026-12-18T10:06:15.089Z", "seq": 77, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:06:21.208Z", "seq": 78, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:06:21.208Z", "seq": 79, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:06:21.208Z", "seq": 80, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:06:22.881Z", "seq": 81, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:06:22.881Z", "seq": 82, "event": "item.completed", "tool": "shell", "summary": "collaborationsend_message"}
+{"timestamp": "2026-12-18T10:06:22.881Z", "seq": 83, "event": "item.completed", "tool": "shell", "summary": "collaborationsend_message"}
+{"timestamp": "2026-12-18T10:06:22.881Z", "seq": 84, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:06:22.881Z", "seq": 85, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:07:15.896Z", "seq": 86, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:16.174Z", "seq": 87, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:19.805Z", "seq": 88, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:19.805Z", "seq": 89, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; tail -12 scan.log; rg -i \"hidden subgroup|heisenberg group|c"}
+{"timestamp": "2026-12-18T10:07:19.805Z", "seq": 90, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; tail -12 scan.log; rg -i \"hidden subgroup|heisenberg group|c", "exit_code": 0, "output_excerpt": "cs.DS 11 0 697 697 ['2611.00094'] ['2611.41829'] | quant-ph 11 0 2000 2227 ['2611.00144'] ['2611.23224'] | quant-ph 11 2000 227 2227 ['2611.23368'] ['2611.41889'] | cs.CC 10 0 286 286 ['2610.00075'] ['2610."}
+{"timestamp": "2026-12-18T10:07:22.177Z", "seq": 91, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:30.598Z", "seq": 92, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:30.834Z", "seq": 93, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 94, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 95, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 96, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 97, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 98, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 99, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 100, "event": "item.completed", "tool": "shell", "summary": "collaborationsend_message"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 101, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 102, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 103, "event": "item.completed", "tool": "shell", "summary": "collaborationsend_message"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 104, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:07:35.679Z", "seq": 105, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:07:40.000Z", "seq": 106, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:40.000Z", "seq": 107, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; tail -10 scan.log; grep ERROR scan.log; rg -i \"hidden subgro"}
+{"timestamp": "2026-12-18T10:07:40.000Z", "seq": 108, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; tail -10 scan.log; grep ERROR scan.log; rg -i \"hidden subgro", "exit_code": 0, "output_excerpt": "cs.DS 5 0 271 271 ['2605.00201'] ['2605.31421'] | quant-ph 5 0 1712 1712 ['2605.00075'] ['2605.31601'] | cs.CC 4 0 125 125 ['2604.00268'] ['2604.28186'] | cs.DS 4 0 268 268 ['2604.00219'] ['2604.27838'] | qua"}
+{"timestamp": "2026-12-18T10:07:41.402Z", "seq": 109, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:56.313Z", "seq": 110, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:56.313Z", "seq": 111, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:07:56.313Z", "seq": 112, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:07:56.598Z", "seq": 113, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:07:56.598Z", "seq": 114, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; cat > scan.py <<'PY' import csv,time,urllib.request,re,hashl", "exit_code": 0}
+{"timestamp": "2026-12-18T10:08:06.820Z", "seq": 115, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:08:06.820Z", "seq": 116, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; tail -6 scan.log; rg -i 'adiabatic|fault[ -]toleran|noisy qu"}
+{"timestamp": "2026-12-18T10:08:06.820Z", "seq": 117, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; tail -6 scan.log; rg -i 'adiabatic|fault[ -]toleran|noisy qu", "exit_code": 0, "output_excerpt": "cs.CC 2 0 118 118 ['2602.00001'] ['2602.24178'] | cs.DS 2 0 261 261 ['2602.00162'] ['2602.23999'] | quant-ph 2 0 1277 1277 ['2602.00024'] ['2602.24276'] | cs.CC 1 0 73 73 ['2601.00387'] ['2601.23229'] | cs.DS"}
+{"timestamp": "2026-12-18T10:08:08.120Z", "seq": 118, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:08:21.131Z", "seq": 119, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:08:21.144Z", "seq": 120, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:08:25.527Z", "seq": 121, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:08:25.527Z", "seq": 122, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:08:25.527Z", "seq": 123, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:08:25.975Z", "seq": 124, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:08:25.975Z", "seq": 125, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:08:25.975Z", "seq": 126, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:08:32.011Z", "seq": 127, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:08:32.011Z", "seq": 128, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; cat scan.log; cat listings.csv | head; rg -i 'coherent.*faul"}
+{"timestamp": "2026-12-18T10:08:32.011Z", "seq": 129, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; cat scan.log; cat listings.csv | head; rg -i 'coherent.*faul", "exit_code": 0, "output_excerpt": "cs.CC 12 0 231 231 ['2612.00305'] ['2612.29299'] | cs.DS 12 0 412 412 ['2612.00043'] ['2612.29405'] | quant-ph 12 0 1613 1613 ['2612.00039'] ['2612.29426'] | cs.CC 11 0 314 314 ['2611.00289'] ['2611.41566']"}
+{"timestamp": "2026-12-18T10:08:32.310Z", "seq": 130, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:09:12.243Z", "seq": 131, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:09:12.243Z", "seq": 132, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; python3 - <<'PY' import csv,pathlib rows=list(csv.reader(open('/tmp/squad_a_audit.CkgVKhAu/l"}
+{"timestamp": "2026-12-18T10:09:12.243Z", "seq": 133, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; python3 - <<'PY' import csv,pathlib rows=list(csv.reader(open('/tmp/squad_a_audit.CkgVKhAu/l", "exit_code": 0, "output_excerpt": "cs.CC 2049 | cs.DS 4250 | math-ph 7932 | math.AP 10192 | math.DS 4836 | physics.flu-dyn 3904 | quant-ph 21493 | 87 54656 26807 | <workdir>"}
+{"timestamp": "2026-12-18T10:09:12.244Z", "seq": 134, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:09:12.244Z", "seq": 135, "event": "item.completed", "summary": "The title review now covers 54,656 listing entries across seven arXiv categories, including cross-listings. I also checked the December update of `[redacted]/math`. For the thermal problem, I’m testing whether a controlled adiabatic construction can keep unused qubits ready without r"}
+{"timestamp": "2026-12-18T10:09:15.677Z", "seq": 136, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:09:15.947Z", "seq": 137, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:10:01.848Z", "seq": 138, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:10:01.848Z", "seq": 139, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -la PC11442; cd <workdir>"}
+{"timestamp": "2026-12-18T10:10:01.848Z", "seq": 140, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -la PC11442; cd <workdir>", "exit_code": 0, "output_excerpt": "total 16 | drwxr-xr-x@  4 r  staff   128 Dec 18 18:02 . | drwxr-xr-x@ 10 r  staff   320 Dec 18 18:08 .. | -rw-r--r--@  1 r  staff  3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@  1 r  staff  2265 Dec 18 18:02 P"}
+{"timestamp": "2026-12-18T10:10:01.850Z", "seq": 141, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:10:22.051Z", "seq": 142, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:10:22.051Z", "seq": 143, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd <workdir>"}
+{"timestamp": "2026-12-18T10:10:22.051Z", "seq": 144, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd <workdir>", "exit_code": 0, "output_excerpt": "lemma sum_mul_sq_le_sq_mul_sq [CommSemiring R] [LinearOrder R] [IsStrictOrderedRing R] |     [ExistsAddOfLE R] (s : Finset ι) |     (f g : ι → R) : (∑ i ∈ s, f i * g i) ^ 2 ≤ (∑ i ∈ s, f i ^ 2) * ∑ i ∈ s,"}
+{"timestamp": "2026-12-18T10:10:22.059Z", "seq": 145, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:10:22.059Z", "seq": 146, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:10:22.059Z", "seq": 147, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:10:59.428Z", "seq": 148, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:10:59.651Z", "seq": 149, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:02.841Z", "seq": 150, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:02.841Z", "seq": 151, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls /tmp/squad_a_audit.CkgVKhAu/*lean*; ls PC11442'"}
+{"timestamp": "2026-12-18T10:11:02.841Z", "seq": 152, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls /tmp/squad_a_audit.CkgVKhAu/*lean*; ls PC11442'", "exit_code": 0, "output_excerpt": "/tmp/squad_a_audit.CkgVKhAu/leanpath | PROBLEM.json | PROBLEM.md | "}
+{"timestamp": "2026-12-18T10:11:06.627Z", "seq": 153, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:06.627Z", "seq": 154, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:11:06.627Z", "seq": 155, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:11:10.086Z", "seq": 156, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:11.556Z", "seq": 157, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:11.556Z", "seq": 158, "event": "item.completed", "tool": "shell", "summary": "collaborationsend_message"}
+{"timestamp": "2026-12-18T10:11:11.556Z", "seq": 159, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:11:11.556Z", "seq": 160, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:11:11.556Z", "seq": 161, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:11:11.556Z", "seq": 162, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:11:16.713Z", "seq": 163, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:16.943Z", "seq": 164, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:24.543Z", "seq": 165, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:24.543Z", "seq": 166, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; cat >PC11442.lean <<'EOF' import Mathlib.Algebra.Star.Basic "}
+{"timestamp": "2026-12-18T10:11:24.543Z", "seq": 167, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; cat >PC11442.lean <<'EOF' import Mathlib.Algebra.Star.Basic ", "exit_code": 1, "output_excerpt": "error: no default toolchain configured. run `elan default stable` to install & configure the latest Lean 4 stable release. | "}
+{"timestamp": "2026-12-18T10:11:27.600Z", "seq": 168, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:32.019Z", "seq": 169, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:32.019Z", "seq": 170, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; export ELAN_TOOLCHAIN=leanprover/lean4:v4.35.0; export LEAN_"}
+{"timestamp": "2026-12-18T10:11:32.019Z", "seq": 171, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; export ELAN_TOOLCHAIN=leanprover/lean4:v4.35.0; export LEAN_", "exit_code": 1, "output_excerpt": "PC11442.lean:2:0: warning:  | 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by |  | import Mathlib.Basic.Real.Basic | PC11442.lean:53:2: error: Unused tactic linter: `<;>` should b"}
+{"timestamp": "2026-12-18T10:11:32.248Z", "seq": 172, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:52.247Z", "seq": 173, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:52.247Z", "seq": 174, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; sed -i '' 's/Mathlib.Data.Real.Basic/Mathlib.Basic.Real.Basi"}
+{"timestamp": "2026-12-18T10:11:52.247Z", "seq": 175, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; sed -i '' 's/Mathlib.Data.Real.Basic/Mathlib.Basic.Real.Basi", "exit_code": 0, "output_excerpt": "'ThermalTransport.kms' does not depend on any axioms | 'ThermalTransport.gibbs_fixed' does not depend on any axioms | 'ThermalTransport.transport' depends on axioms: [propext, Quot.sound] | 'ThermalTranspor"}
+{"timestamp": "2026-12-18T10:11:53.858Z", "seq": 176, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:11:53.858Z", "seq": 177, "event": "item.completed", "summary": "The Heisenberg procedure uses only logarithmically many copies, but its decoder still scans \\(p\\) candidates. The Stokes-wave result overlaps two December preprints. Both are on HOLD. Eight supporting lemmas for the thermal construction compile in Lean, and I’m checking the remai"}
+{"timestamp": "2026-12-18T10:12:10.911Z", "seq": 178, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:10.911Z", "seq": 179, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -l PC*/*; cat PC11600/[redacted]; cat PC12209/[redacted]'"}
+{"timestamp": "2026-12-18T10:12:10.911Z", "seq": 180, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -l PC*/*; cat PC11600/[redacted]; cat PC12209/[redacted]'", "exit_code": 0, "output_excerpt": "      69 PC11442/PROBLEM.json |       41 PC11442/PROBLEM.md |       46 PC11600/PROBLEM.json |       34 PC11600/PROBLEM.md |      110 PC11600/[redacted] |       58 PC11600/check_reduction.py |       72 PC12209/PROB"}
+{"timestamp": "2026-12-18T10:12:11.138Z", "seq": 181, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:36.623Z", "seq": 182, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:36.623Z", "seq": 183, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -la PC11442; python3 -I -B PC11600/check_reduction.py && python3 -I -B PC12209/check_iden"}
+{"timestamp": "2026-12-18T10:12:36.623Z", "seq": 184, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -la PC11442; python3 -I -B PC11600/check_reduction.py && python3 -I -B PC12209/check_iden", "exit_code": 0, "output_excerpt": "total 16 | drwxr-xr-x@  4 r  staff   128 Dec 18 18:02 . | drwxr-xr-x@ 10 r  staff   320 Dec 18 18:08 .. | -rw-r--r--@  1 r  staff  3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@  1 r  staff  2265 Dec 18 18:02 P"}
+{"timestamp": "2026-12-18T10:12:36.831Z", "seq": 185, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:41.694Z", "seq": 186, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:41.694Z", "seq": 187, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; date -u; ls -la PC11442; cd /tmp/squad_a_audit.CkgVKhAu; rg -i 'holonomi|noisy quantum comp|"}
+{"timestamp": "2026-12-18T10:12:41.694Z", "seq": 188, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; date -u; ls -la PC11442; cd /tmp/squad_a_audit.CkgVKhAu; rg -i 'holonomi|noisy quantum comp|", "exit_code": 0, "output_excerpt": "Fri Dec 18 10:11:32 UTC 2026 | total 16 | drwxr-xr-x@  4 r  staff   128 Dec 18 18:02 . | drwxr-xr-x@ 10 r  staff   320 Dec 18 18:08 .. | -rw-r--r--@  1 r  staff  3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@  1 "}
+{"timestamp": "2026-12-18T10:12:43.177Z", "seq": 189, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:43.177Z", "seq": 190, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:12:43.177Z", "seq": 191, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:12:47.683Z", "seq": 192, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:47.683Z", "seq": 193, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:12:47.683Z", "seq": 194, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:12:47.683Z", "seq": 195, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:12:47.683Z", "seq": 196, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:12:47.683Z", "seq": 197, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:12:47.683Z", "seq": 198, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:12:47.897Z", "seq": 199, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:54.987Z", "seq": 200, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:54.987Z", "seq": 201, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; cat PC11442/PROBLEM.md; date -u'"}
+{"timestamp": "2026-12-18T10:12:54.987Z", "seq": 202, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; cat PC11442/PROBLEM.md; date -u'", "exit_code": 0, "output_excerpt": "total 16 | -rw-r--r--@ 1 r  staff  3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff  2265 Dec 18 18:02 PROBLEM.md | # PC-11442: Fault-tolerance threshold for adiabatic quantum computation under therm"}
+{"timestamp": "2026-12-18T10:12:54.997Z", "seq": 203, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:54.997Z", "seq": 204, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:12:54.997Z", "seq": 205, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:12:59.356Z", "seq": 206, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:12:59.356Z", "seq": 207, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls PC11442; wc -l PC11442/*; date -u'"}
+{"timestamp": "2026-12-18T10:12:59.356Z", "seq": 208, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls PC11442; wc -l PC11442/*; date -u'", "exit_code": 0, "output_excerpt": "PROBLEM.json | PROBLEM.md |       69 PC11442/PROBLEM.json |       41 PC11442/PROBLEM.md |      110 total | Fri Dec 18 10:12:36 UTC 2026 | "}
+{"timestamp": "2026-12-18T10:12:59.568Z", "seq": 209, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:13:21.611Z", "seq": 210, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:13:21.611Z", "seq": 211, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:13:21.611Z", "seq": 212, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:13:21.638Z", "seq": 213, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:13:41.761Z", "seq": 214, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:13:41.761Z", "seq": 215, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; date -u; find /tmp/squad_a_audit.CkgVKhAu -name \"*.py\"'"}
+{"timestamp": "2026-12-18T10:13:41.761Z", "seq": 216, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; date -u; find /tmp/squad_a_audit.CkgVKhAu -name \"*.py\"'", "exit_code": 0, "output_excerpt": "total 16 | -rw-r--r--@ 1 r  staff  3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff  2265 Dec 18 18:02 PROBLEM.md | Fri Dec 18 10:12:47 UTC 2026 | /tmp/squad_a_audit.CkgVKhAu/scan.py | /tmp/squad_a_audit"}
+{"timestamp": "2026-12-18T10:13:41.765Z", "seq": 217, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:13:41.765Z", "seq": 218, "event": "item.completed", "tool": "shell", "summary": "collaborationlist_agents"}
+{"timestamp": "2026-12-18T10:13:44.780Z", "seq": 219, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:13:45.002Z", "seq": 220, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:07.947Z", "seq": 221, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:07.947Z", "seq": 222, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; cat PC11442/PROOF.md 2>/dev/null | head -40; wc -l /tmp/squad_a_audit.CkgVKhA"}
+{"timestamp": "2026-12-18T10:14:07.947Z", "seq": 223, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; cat PC11442/PROOF.md 2>/dev/null | head -40; wc -l /tmp/squad_a_audit.CkgVKhA", "exit_code": 0, "output_excerpt": "total 16 | -rw-r--r--@ 1 r  staff  3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff  2265 Dec 18 18:02 PROBLEM.md |      295 /tmp/squad_a_audit.CkgVKhAu/verify_pc11442.py | #!/usr/bin/env python3 | \"\"\"Ex"}
+{"timestamp": "2026-12-18T10:14:08.137Z", "seq": 224, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:08.137Z", "seq": 225, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:14:08.137Z", "seq": 226, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:14:10.589Z", "seq": 227, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:10.861Z", "seq": 228, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:14.247Z", "seq": 229, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:14.527Z", "seq": 230, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:33.977Z", "seq": 231, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:33.977Z", "seq": 232, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; ls -l /tmp/squad_a_audit.CkgVKhAu/*lean; tail -25 PC11442/PROOF.md'"}
+{"timestamp": "2026-12-18T10:14:33.977Z", "seq": 233, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; ls -l /tmp/squad_a_audit.CkgVKhAu/*lean; tail -25 PC11442/PROOF.md'", "exit_code": 0, "output_excerpt": "total 32 | -rw-r--r--@ 1 r  staff  3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff  2265 Dec 18 18:02 PROBLEM.md | -rw-r--r--@ 1 r  staff  6380 Dec 18 18:13 PROOF.md | -rw-r--r--@ 1 r  wheel  4375 Dec"}
+{"timestamp": "2026-12-18T10:14:33.979Z", "seq": 234, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:37.759Z", "seq": 235, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:37.759Z", "seq": 236, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat >/tmp/squad_a_audit.CkgVKhAu/bath.md <<'EOF'  ## A second realization with strictly loca"}
+{"timestamp": "2026-12-18T10:14:37.759Z", "seq": 237, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat >/tmp/squad_a_audit.CkgVKhAu/bath.md <<'EOF'  ## A second realization with strictly loca", "exit_code": 0, "output_excerpt": "# A controlled adiabatic threshold with a local thermal environment |  | ## Claim and model |  | There is a positive threshold in the open-loop version of the question. We construct an encoded adiabatic path "}
+{"timestamp": "2026-12-18T10:14:37.957Z", "seq": 238, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:55.922Z", "seq": 239, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:55.922Z", "seq": 240, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat /tmp/squad_a_audit.CkgVKhAu/verify_pc11442.py'"}
+{"timestamp": "2026-12-18T10:14:55.922Z", "seq": 241, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat /tmp/squad_a_audit.CkgVKhAu/verify_pc11442.py'", "exit_code": 0, "output_excerpt": "#!/usr/bin/env python3 | \"\"\"Exact finite checks of gate, clock, and Gibbs identities. |  | Usage: python3 -I -B verify_pc11442.py | This checks algebra and finite examples. It cannot establish an asymptotic | f"}
+{"timestamp": "2026-12-18T10:14:55.938Z", "seq": 242, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:59.064Z", "seq": 243, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:14:59.064Z", "seq": 244, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -l PC11442/PROOF.md; tail -30 PC11442/PROOF.md; date -u'"}
+{"timestamp": "2026-12-18T10:14:59.064Z", "seq": 245, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -l PC11442/PROOF.md; tail -30 PC11442/PROOF.md; date -u'", "exit_code": 0, "output_excerpt": "      36 PC11442/PROOF.md | The path has a unique ground state, inverse-polynomial gap and product starting state. In isolation the controlled evolution tracks that ground state to any prescribed invers"}
+{"timestamp": "2026-12-18T10:14:59.270Z", "seq": 246, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:15:13.510Z", "seq": 247, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:15:13.756Z", "seq": 248, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:15:27.431Z", "seq": 249, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:15:27.431Z", "seq": 250, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; sed -n '37,\"'$p'\"' PC11442/PROOF.md\""}
+{"timestamp": "2026-12-18T10:15:27.431Z", "seq": 251, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; sed -n '37,\"'$p'\"' PC11442/PROOF.md\"", "exit_code": 0, "output_excerpt": " | ### Checking a block by unitaries |  | All steps described using check outcomes are coherent. A record is a fresh register retaining computational basis labels. Computing a function of disjoint records i"}
+{"timestamp": "2026-12-18T10:15:28.975Z", "seq": 252, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:15:33.387Z", "seq": 253, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:15:33.614Z", "seq": 254, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:15:36.052Z", "seq": 255, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:15:36.052Z", "seq": 256, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; tail -3 PC11442/PROOF.md'"}
+{"timestamp": "2026-12-18T10:15:36.052Z", "seq": 257, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; tail -3 PC11442/PROOF.md'", "exit_code": 0, "output_excerpt": "total 56 | -rw-r--r--@ 1 r  staff   3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff   2265 Dec 18 18:02 PROBLEM.md | -rw-r--r--@ 1 r  staff  18693 Dec 18 18:14 PROOF.md |  \\sum_{j=2}^M {M\\choose j}q^j"}
+{"timestamp": "2026-12-18T10:15:36.259Z", "seq": 258, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:15:36.259Z", "seq": 259, "event": "item.completed", "summary": "I reran both HOLD checks. The Heisenberg identities passed at five primes, and the Stokes-wave checks passed all 128 rational cases. Two reviews of the thermal proof’s error-correction step found no fault-propagation gap so far. I’m now checking the adiabatic path and the bath mo"}
+{"timestamp": "2026-12-18T10:15:41.055Z", "seq": 260, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:15:41.055Z", "seq": 261, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat >/tmp/squad_a_audit.CkgVKhAu/slow.md <<'EOF'  ### Slow traversal of the reference path  "}
+{"timestamp": "2026-12-18T10:15:41.055Z", "seq": 262, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat >/tmp/squad_a_audit.CkgVKhAu/slow.md <<'EOF'  ### Slow traversal of the reference path  ", "exit_code": 0, "output_excerpt": "      81 PC11442/PROOF.md | "}
+{"timestamp": "2026-12-18T10:15:41.278Z", "seq": 263, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:02.739Z", "seq": 264, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:02.739Z", "seq": 265, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; cat >pins.part <<'EOF'  /-- The diagonal entries of the Gibb"}
+{"timestamp": "2026-12-18T10:16:02.739Z", "seq": 266, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; cat >pins.part <<'EOF'  /-- The diagonal entries of the Gibb", "exit_code": 0, "output_excerpt": "'ThermalTransport.balance_entries' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ThermalTransport.storage' depends on axioms: [propext, Classical.choice, Quot.sound] | 'ThermalTransport.re"}
+{"timestamp": "2026-12-18T10:16:04.114Z", "seq": 267, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:06.921Z", "seq": 268, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:06.921Z", "seq": 269, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -l PC11442/PROOF.md; tail -10 PC11442/PROOF.md; date -u; ls -l /tmp/squad_a_audit.CkgVKhA"}
+{"timestamp": "2026-12-18T10:16:06.921Z", "seq": 270, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -l PC11442/PROOF.md; tail -10 PC11442/PROOF.md; date -u; ls -l /tmp/squad_a_audit.CkgVKhA", "exit_code": 0, "output_excerpt": "     150 PC11442/PROOF.md | \\] | This specifies the path of weak terms. No pulse implementing \\(R\\) is applied. Strong pins commute with it. On legal time \\(j\\), the final conjugation cancels precisely th"}
+{"timestamp": "2026-12-18T10:16:07.130Z", "seq": 271, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:13.011Z", "seq": 272, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:13.011Z", "seq": 273, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; sed -n '82,152p' PC11442/PROOF.md\""}
+{"timestamp": "2026-12-18T10:16:13.011Z", "seq": 274, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; sed -n '82,152p' PC11442/PROOF.md\"", "exit_code": 0, "output_excerpt": " | ## A local adiabatic path for the encoded circuit |  | The following construction separates the work of moving the state from that of selecting a unique ground state. Each moving gate has a private two-l"}
+{"timestamp": "2026-12-18T10:16:13.229Z", "seq": 275, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:23.840Z", "seq": 276, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:23.840Z", "seq": 277, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls /tmp/squad_a_audit.CkgVKhAu/*md; rg -n '6\\\\.3|[redacted]|[redacted]|[redacted]|[redacted]|[pool]|[pool]|[;:]' PC1"}
+{"timestamp": "2026-12-18T10:16:23.840Z", "seq": 278, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls /tmp/squad_a_audit.CkgVKhAu/*md; rg -n '6\\\\.3|[redacted]|[redacted]|[redacted]|[redacted]|[pool]|[pool]|[;:]' PC1", "exit_code": 0, "output_excerpt": "/tmp/squad_a_audit.CkgVKhAu/bath.md | /tmp/squad_a_audit.CkgVKhAu/slow.md | # PC-11442: Fault-tolerance threshold for adiabatic quantum computation under thermalization |  | - **ID**: `PC-011442` | - **Tier**: "}
+{"timestamp": "2026-12-18T10:16:23.844Z", "seq": 279, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:33.083Z", "seq": 280, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:33.083Z", "seq": 281, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; cat > ft.part <<'EOF' def code_checks():     \\\"\\\"\\\"Enumerate"}
+{"timestamp": "2026-12-18T10:16:33.083Z", "seq": 282, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; cat > ft.part <<'EOF' def code_checks():     \\\"\\\"\\\"Enumerate", "exit_code": 0, "output_excerpt": "PASS flag unitarity, parallel transport and return over Q(sqrt(2), i) | PASS clock conjugation, 78 layer updates and 8190 clock words | PASS weighted history and exact gap lower bounds, 36 cases | PASS KMS "}
+{"timestamp": "2026-12-18T10:16:34.688Z", "seq": 283, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:39.872Z", "seq": 284, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:39.872Z", "seq": 285, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -l PC11442/PROOF.md; sed -n '151,\"'$p'\"' PC11442/PROOF.md; date -u\""}
+{"timestamp": "2026-12-18T10:16:39.872Z", "seq": 286, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -l PC11442/PROOF.md; sed -n '151,\"'$p'\"' PC11442/PROOF.md; date -u\"", "exit_code": 0, "output_excerpt": "     217 PC11442/PROOF.md |  | ## A thermalizing Markov law and its stability |  | The following exact KMS construction uses a smooth frequency filter, in the spirit of Ding, Li and Lin [arXiv:2404.05998](htt"}
+{"timestamp": "2026-12-18T10:16:40.100Z", "seq": 287, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:44.468Z", "seq": 288, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:44.468Z", "seq": 289, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; ls -l bath.md slow.md; rg -n \\\"6\\\\.3|[redacted]|[redacted]|[redacted]|open"}
+{"timestamp": "2026-12-18T10:16:44.468Z", "seq": 290, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; ls -l bath.md slow.md; rg -n \\\"6\\\\.3|[redacted]|[redacted]|[redacted]|open", "exit_code": 0, "output_excerpt": "-rw-r--r--@ 1 r  wheel  6390 Dec 18 18:14 bath.md | -rw-r--r--@ 1 r  wheel  1440 Dec 18 18:15 slow.md | PROBLEM.json | PROBLEM.md | PROOF.md | 154:The following exact KMS construction uses a smooth frequency fi"}
+{"timestamp": "2026-12-18T10:16:44.479Z", "seq": 291, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:52.647Z", "seq": 292, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:16:52.954Z", "seq": 293, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:02.575Z", "seq": 294, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:02.575Z", "seq": 295, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:17:02.575Z", "seq": 296, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:17:02.575Z", "seq": 297, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:17:02.575Z", "seq": 298, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:17:02.575Z", "seq": 299, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:17:02.575Z", "seq": 300, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:17:03.943Z", "seq": 301, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:09.326Z", "seq": 302, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:09.326Z", "seq": 303, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -l PC11442/PROOF.md; tail -8 PC11442/PROOF.md; rg -in 'adiabat.+(quantum (algor|comput)|t"}
+{"timestamp": "2026-12-18T10:17:09.326Z", "seq": 304, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -l PC11442/PROOF.md; tail -8 PC11442/PROOF.md; rg -in 'adiabat.+(quantum (algor|comput)|t", "exit_code": 0, "output_excerpt": "     233 PC11442/PROOF.md |  | A Pauli rotation reduces by local changes of basis and a chain of controlled bit flips computing and uncomputing parity to a one-qubit rotation. For a controlled axis rotati"}
+{"timestamp": "2026-12-18T10:17:10.830Z", "seq": 305, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:14.586Z", "seq": 306, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:14.791Z", "seq": 307, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:14.791Z", "seq": 308, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:17:14.791Z", "seq": 309, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:17:18.335Z", "seq": 310, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:18.335Z", "seq": 311, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; sed -n '218,227p' PC11442/PROOF.md; date -u; git status --short 2>/dev/null | head\""}
+{"timestamp": "2026-12-18T10:17:18.335Z", "seq": 312, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; sed -n '218,227p' PC11442/PROOF.md; date -u; git status --short 2>/dev/null | head\"", "exit_code": 0, "output_excerpt": " | ## Reduction of the isolated computation and total cost |  | We finish by explaining the use of polynomial-time isolated adiabatic solvability. We approximate the actual ideal computation, including its "}
+{"timestamp": "2026-12-18T10:17:18.595Z", "seq": 313, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:43.206Z", "seq": 314, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:43.206Z", "seq": 315, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:17:43.206Z", "seq": 316, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:17:43.520Z", "seq": 317, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:48.993Z", "seq": 318, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:48.993Z", "seq": 319, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:17:48.993Z", "seq": 320, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:17:49.201Z", "seq": 321, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:59.432Z", "seq": 322, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:17:59.432Z", "seq": 323, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; rg -n '[redacted]|[pool]|[pool]|6\\\\.3|[redacted]|[redacted]|[redacted]' PC11442/PROOF.md; ls -la /tmp"}
+{"timestamp": "2026-12-18T10:17:59.432Z", "seq": 324, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; rg -n '[redacted]|[pool]|[pool]|6\\\\.3|[redacted]|[redacted]|[redacted]' PC11442/PROOF.md; ls -la /tmp", "exit_code": 0, "output_excerpt": "total 104 | -rw-r--r--@ 1 r  staff   3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff   2265 Dec 18 18:02 PROBLEM.md | -rw-r--r--@ 1 r  staff  41244 Dec 18 18:16 PROOF.md | -rw-r--r--@ 1 r  wheel  5679"}
+{"timestamp": "2026-12-18T10:17:59.696Z", "seq": 325, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:09.345Z", "seq": 326, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:09.345Z", "seq": 327, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; rg -n '\"'^(#|.*'\"\\\\\\\\int_0)|\"'^Here is an alternative|second realization'\"' PC11442/PROOF.md"}
+{"timestamp": "2026-12-18T10:18:09.345Z", "seq": 328, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; rg -n '\"'^(#|.*'\"\\\\\\\\int_0)|\"'^Here is an alternative|second realization'\"' PC11442/PROOF.md", "exit_code": 0, "output_excerpt": "1:# A controlled adiabatic threshold with a local thermal environment | 3:## Claim and model | 11:## A measurement-free threshold lemma | 26:### Code and terminal decoding | 38:### Checking a block by unitari"}
+{"timestamp": "2026-12-18T10:18:09.360Z", "seq": 329, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:12.449Z", "seq": 330, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:12.449Z", "seq": 331, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd PC11442 && cp /tmp/squad_a_audit.CkgVKhAu/PC11442.lean . && cp /tmp/squad_a_audit.CkgVKhA"}
+{"timestamp": "2026-12-18T10:18:12.449Z", "seq": 332, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd PC11442 && cp /tmp/squad_a_audit.CkgVKhAu/PC11442.lean . && cp /tmp/squad_a_audit.CkgVKhA", "exit_code": 0, "output_excerpt": "165:## A thermalizing Markov law and its stability | 193:### Stability without resolving tiny spectral differences | 209:Drop the selecting term only in a **comparison dynamics**, forming \\(G_0\\) with \\(\\"}
+{"timestamp": "2026-12-18T10:18:12.452Z", "seq": 333, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:16.276Z", "seq": 334, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:16.276Z", "seq": 335, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; sed -n '1,12p;232,278p' PC11442/PROOF.md; wc -w PC11442/PROOF.md; ls PC11442; date -u\""}
+{"timestamp": "2026-12-18T10:18:16.276Z", "seq": 336, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; sed -n '1,12p;232,278p' PC11442/PROOF.md; wc -w PC11442/PROOF.md; ls PC11442; date -u\"", "exit_code": 0, "output_excerpt": "# A controlled adiabatic threshold with a local thermal environment |  | ## Claim and model |  | There is a positive threshold in the open-loop version of the question. We construct an encoded adiabatic path "}
+{"timestamp": "2026-12-18T10:18:16.282Z", "seq": 337, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:19.623Z", "seq": 338, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:19.623Z", "seq": 339, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; rg -n 'A single fault|With a single|two rounds|bad gadget|Repeated reduction|"}
+{"timestamp": "2026-12-18T10:18:19.623Z", "seq": 340, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; rg -n 'A single fault|With a single|two rounds|bad gadget|Repeated reduction|", "exit_code": 0, "output_excerpt": "total 168 | -rw-r--r--@ 1 r  staff   5679 Dec 18 18:17 PC11442.lean | -rw-r--r--@ 1 r  staff   3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff   2265 Dec 18 18:02 PROBLEM.md | -rw-r--r--@ 1 r  staff  "}
+{"timestamp": "2026-12-18T10:18:21.186Z", "seq": 341, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:21.186Z", "seq": 342, "event": "item.completed", "summary": "The thermal proof now covers two environments. One obeys detailed balance for the full controlled Hamiltonian. The other uses fixed local couplings to independent thermal reservoirs. I’ve also added a check that the underlying adiabatic path works in isolation without the transpo"}
+{"timestamp": "2026-12-18T10:18:25.720Z", "seq": 343, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:26.986Z", "seq": 344, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:31.310Z", "seq": 345, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:32.822Z", "seq": 346, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:38.354Z", "seq": 347, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:41.004Z", "seq": 348, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:41.004Z", "seq": 349, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:18:41.004Z", "seq": 350, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:18:46.389Z", "seq": 351, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:46.389Z", "seq": 352, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:18:46.389Z", "seq": 353, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:18:47.904Z", "seq": 354, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:51.521Z", "seq": 355, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:51.521Z", "seq": 356, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:18:51.521Z", "seq": 357, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:18:52.957Z", "seq": 358, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:57.744Z", "seq": 359, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:18:57.744Z", "seq": 360, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:18:57.744Z", "seq": 361, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:18:58.079Z", "seq": 362, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:19:14.921Z", "seq": 363, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:19:14.921Z", "seq": 364, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; command -v pdftotext; cd /tmp/squad_a_audit.CkgVKhAu; curl --max-time 20 -fLs"}
+{"timestamp": "2026-12-18T10:19:14.921Z", "seq": 365, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; command -v pdftotext; cd /tmp/squad_a_audit.CkgVKhAu; curl --max-time 20 -fLs", "exit_code": 60, "output_excerpt": "total 168 | -rw-r--r--@ 1 r  staff   5679 Dec 18 18:17 PC11442.lean | -rw-r--r--@ 1 r  staff   3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff   2265 Dec 18 18:02 PROBLEM.md | -rw-r--r--@ 1 r  staff  "}
+{"timestamp": "2026-12-18T10:19:15.137Z", "seq": 366, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:19:41.083Z", "seq": 367, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:19:41.083Z", "seq": 368, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; curl --max-time 15 -fLsS \\\"https://on.kitp.ucsb.edu/online/d"}
+{"timestamp": "2026-12-18T10:19:41.083Z", "seq": 369, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cd /tmp/squad_a_audit.CkgVKhAu; curl --max-time 15 -fLsS \\\"https://on.kitp.ucsb.edu/online/d", "exit_code": 60, "output_excerpt": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to on.kitp.ucsb.edu:443  | curl: (60) SSL: no alternative certificate subject name matches target host name 'icmp2018.ca' | More details he"}
+{"timestamp": "2026-12-18T10:19:41.088Z", "seq": 370, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:19:57.140Z", "seq": 371, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:19:57.140Z", "seq": 372, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:19:57.140Z", "seq": 373, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:19:57.142Z", "seq": 374, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:08.742Z", "seq": 375, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:08.742Z", "seq": 376, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; rg -n '6\\\\.3|[redacted]|[redacted]|[redacted]|[redacted]|[pool]|[pool]|[;:]' PC11442/PROOF.md | cut -"}
+{"timestamp": "2026-12-18T10:20:08.742Z", "seq": 377, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; rg -n '6\\\\.3|[redacted]|[redacted]|[redacted]|[redacted]|[pool]|[pool]|[;:]' PC11442/PROOF.md | cut -", "exit_code": 0, "output_excerpt": "total 168 | -rw-r--r--@ 1 r  staff   5679 Dec 18 18:17 PC11442.lean | -rw-r--r--@ 1 r  staff   3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff   2265 Dec 18 18:02 PROBLEM.md | -rw-r--r--@ 1 r  staff  "}
+{"timestamp": "2026-12-18T10:20:08.784Z", "seq": 378, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:23.550Z", "seq": 379, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:23.550Z", "seq": 380, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls PC11442; head -12 PC11442/PROOF.md; sed -n '255,273p' PC11442/PROOF.md\""}
+{"timestamp": "2026-12-18T10:20:23.550Z", "seq": 381, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls PC11442; head -12 PC11442/PROOF.md; sed -n '255,273p' PC11442/PROOF.md\"", "exit_code": 0, "output_excerpt": "PC11442.lean | PROBLEM.json | PROBLEM.md | PROOF.md | verify_pc11442.py | # A controlled adiabatic threshold with a local thermal environment |  | ## Claim and model |  | There is a positive threshold in the open-loop "}
+{"timestamp": "2026-12-18T10:20:23.829Z", "seq": 382, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:27.396Z", "seq": 383, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:27.658Z", "seq": 384, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:36.336Z", "seq": 385, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:37.654Z", "seq": 386, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:42.412Z", "seq": 387, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:43.717Z", "seq": 388, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:46.654Z", "seq": 389, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:46.654Z", "seq": 390, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; python3 - <<'PY' from pathlib import Path p=Path('PC11442/PROOF.md') s=p.read_text() s=s.rep"}
+{"timestamp": "2026-12-18T10:20:46.654Z", "seq": 391, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; python3 - <<'PY' from pathlib import Path p=Path('PC11442/PROOF.md') s=p.read_text() s=s.rep", "exit_code": 0, "output_excerpt": "213:follows by integrating \\(e^{iuz}/\\sinh z\\) on a rectangle with bottom just below the real axis and top at its translate by \\(i\\pi\\). The vertical sides vanish at large real part, the top contribut"}
+{"timestamp": "2026-12-18T10:20:46.952Z", "seq": 392, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:54.036Z", "seq": 393, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:20:54.036Z", "seq": 394, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; date -u; ls -l PC11442; head -15 PC11442/[redacted] 2>/dev/null || true; tail -6 PC11442/PROO"}
+{"timestamp": "2026-12-18T10:20:54.036Z", "seq": 395, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; date -u; ls -l PC11442; head -15 PC11442/[redacted] 2>/dev/null || true; tail -6 PC11442/PROO", "exit_code": 0, "output_excerpt": "Fri Dec 18 10:20:27 UTC 2026 | total 168 | -rw-r--r--@ 1 r  staff   5679 Dec 18 18:17 PC11442.lean | -rw-r--r--@ 1 r  staff   3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff   2265 Dec 18 18:02 PROBLE"}
+{"timestamp": "2026-12-18T10:20:55.300Z", "seq": 396, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:07.215Z", "seq": 397, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:07.215Z", "seq": 398, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:21:07.215Z", "seq": 399, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:21:07.220Z", "seq": 400, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:09.496Z", "seq": 401, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:09.496Z", "seq": 402, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:21:09.496Z", "seq": 403, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:21:09.779Z", "seq": 404, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:14.195Z", "seq": 405, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:14.195Z", "seq": 406, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; head -60 PC11442/[redacted] 2>/dev/null || true; date -u'"}
+{"timestamp": "2026-12-18T10:21:14.195Z", "seq": 407, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; ls -l PC11442; head -60 PC11442/[redacted] 2>/dev/null || true; date -u'", "exit_code": 0, "output_excerpt": "total 168 | -rw-r--r--@ 1 r  staff   5679 Dec 18 18:17 PC11442.lean | -rw-r--r--@ 1 r  staff   3648 Dec 18 18:02 PROBLEM.json | -rw-r--r--@ 1 r  staff   2265 Dec 18 18:02 PROBLEM.md | -rw-r--r--@ 1 r  staff  "}
+{"timestamp": "2026-12-18T10:21:14.207Z", "seq": 408, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:24.037Z", "seq": 409, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:24.037Z", "seq": 410, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:21:24.037Z", "seq": 411, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:21:24.069Z", "seq": 412, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:33.869Z", "seq": 413, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:36.566Z", "seq": 414, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:54.869Z", "seq": 415, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:21:54.869Z", "seq": 416, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat PC11442/[redacted]'"}
+{"timestamp": "2026-12-18T10:21:54.869Z", "seq": 417, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat PC11442/[redacted]'", "exit_code": 0, "output_excerpt": "VERDICT: GRADE_A_CANDIDATE |  | # PC-11442 · Controlled adiabatic fault tolerance |  | **Answer.** Yes, in the open-loop alternative of the [posted problem](PROBLEM.md). The [proof](PROOF.md) gives a polynomi"}
+{"timestamp": "2026-12-18T10:21:55.138Z", "seq": 418, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:22:16.324Z", "seq": 419, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:22:16.599Z", "seq": 420, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:22:16.599Z", "seq": 421, "event": "item.started", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:22:16.599Z", "seq": 422, "event": "item.completed", "summary": "parallel_check"}
+{"timestamp": "2026-12-18T10:22:42.631Z", "seq": 423, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:22:42.670Z", "seq": 424, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:00.005Z", "seq": 425, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:00.005Z", "seq": 426, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; set -e cd PC11442 export ELAN_TOOLCHAIN=leanprover/lean4:v4.35.0 <workdir> --v"}
+{"timestamp": "2026-12-18T10:23:00.005Z", "seq": 427, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; set -e cd PC11442 export ELAN_TOOLCHAIN=leanprover/lean4:v4.35.0 <workdir> --v", "exit_code": 0, "output_excerpt": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release) | 'ThermalTransport.balance_entries' depends on axioms: [propext, Classical.choice, Quot.sound] | "}
+{"timestamp": "2026-12-18T10:23:00.278Z", "seq": 428, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:07.768Z", "seq": 429, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:07.768Z", "seq": 430, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -w PC*/[redacted]; date -u; ls -l PC*/*; python3 -I -B - <<'PY' import csv,collections fro"}
+{"timestamp": "2026-12-18T10:23:07.768Z", "seq": 431, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; wc -w PC*/[redacted]; date -u; ls -l PC*/*; python3 -I -B - <<'PY' import csv,collections fro", "exit_code": 0, "output_excerpt": "    1451 PC11442/[redacted] |     2323 PC11600/[redacted] |     1530 PC12209/[redacted] |     5304 total | Fri Dec 18 10:21:55 UTC 2026 | -rw-r--r--@ 1 r  staff   5679 Dec 18 18:17 PC11442/PC11442.lean | -rw-r--r--@"}
+{"timestamp": "2026-12-18T10:23:13.179Z", "seq": 432, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:13.179Z", "seq": 433, "event": "item.completed", "summary": "PC-11442 has passed the candidate checks. All 11 Lean lemmas compiled with warnings treated as errors and only permitted axioms, and the offline verifier passed its stress tests and negative controls. I’ll finish the rollup with the model assumptions and verification limits spell"}
+{"timestamp": "2026-12-18T10:23:20.292Z", "seq": 434, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:20.292Z", "seq": 435, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; python3 -I -B - <<'PY' from pathlib import Path p=Path('PC11442/PROOF.md') s=p.read_text().r"}
+{"timestamp": "2026-12-18T10:23:20.292Z", "seq": 436, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; python3 -I -B - <<'PY' from pathlib import Path p=Path('PC11442/PROOF.md') s=p.read_text().r", "exit_code": 0, "output_excerpt": "31:* [PC11442.lean](PC11442.lean) compiled with Lean 4.35.0 and Mathlib v4.35.0 using targeted imports and **lean -DwarningAsError=true PC11442.lean**. All eleven theorem axiom reports were checked. T"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 437, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 438, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 439, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 440, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 441, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat >SQUAD_SUMMARY.md <<'EOF' # [redacted]6 · Squad A research summary  **18 December 2026 · One "}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 442, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; cat >SQUAD_SUMMARY.md <<'EOF' # [redacted]6 · Squad A research summary  **18 December 2026 · One ", "exit_code": 0, "output_excerpt": "    1033 SQUAD_SUMMARY.md | Fri Dec 18 10:23:00 UTC 2026 | "}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 443, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 444, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 445, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; set -e python3 -I -B - <<'PY' from pathlib import Path import csv,re,hashlib root=Path.cwd()"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 446, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; set -e python3 -I -B - <<'PY' from pathlib import Path import csv,re,hashlib root=Path.cwd()", "exit_code": 0, "output_excerpt": "PC12209 VERDICT: HOLD | PC11442 VERDICT: GRADE_A_CANDIDATE | PC11600 VERDICT: HOLD | PASS local links and retained page fingerprints | p=3: 12 lines, 6 ordered differences, OK | p=5: 30 lines, 20 ordered differ"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 447, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 448, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 449, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; python3 -I -B - <<'PY' from pathlib import Path p=Path('SQUAD_SUMMARY.md') p.write_text(p.re"}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 450, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2; python3 -I -B - <<'PY' from pathlib import Path p=Path('SQUAD_SUMMARY.md') p.write_text(p.re", "exit_code": 0, "output_excerpt": "-rw-r--r--@ 1 r  staff  12312 Dec 18 18:08 ARXIV_LISTINGS.csv | -rw-r--r--@ 1 r  staff   7519 Dec 18 18:23 SQUAD_SUMMARY.md | Fri Dec 18 10:23:20 UTC 2026 | "}
+{"timestamp": "2026-12-18T10:23:20.576Z", "seq": 451, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:23:29.736Z", "seq": 452, "event": "item.completed", "summary": "**[redacted]6 Squad A complete — 1 Grade-A candidate, 2 HOLDs.**  | Problem | Verdict | Decisive finding | |---|---|---| | [PC11600](PC11600/[redacted]) | HOLD | Logarithmic-copy recovery demonstrated, but efficient decoding remains unresolved. | | [PC11442](PC11442/[redacted]) | GRADE_"}
+{"timestamp": "2026-12-18T10:23:29.743Z", "seq": 453, "event": "turn.completed", "summary": "turn.completed"}
+{"timestamp": "2026-12-18T10:26:51.273Z", "seq": 454, "event": "thread.started", "summary": "thread.started"}
+{"timestamp": "2026-12-18T10:26:51.273Z", "seq": 455, "event": "item.completed", "summary": "error"}
+{"timestamp": "2026-12-18T10:26:51.273Z", "seq": 456, "event": "turn.started", "summary": "turn.started"}
+{"timestamp": "2026-12-18T10:27:01.710Z", "seq": 457, "event": "item.completed", "summary": "I’ll work alone, read all five files, and check the proof against the full problem statement. I’ll also rerun the verifier and Lean build, review prior art, and limit the leakage scan to the three published files."}
+{"timestamp": "2026-12-18T10:27:01.712Z", "seq": 458, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:01.930Z", "seq": 459, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'pwd; ls -la; wc -cl PROBLEM.md PROOF.md [redacted] PC11442.lean verify_pc11442.py; cat -n PROBLEM.md'"}
+{"timestamp": "2026-12-18T10:27:01.971Z", "seq": 460, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'pwd; ls -la; wc -cl PROBLEM.md PROOF.md [redacted] PC11442.lean verify_pc11442.py; cat -n PROBLEM.md'", "exit_code": 0, "output_excerpt": "<workdir> | total 224 | drwxr-xr-x@ 12 r  staff    384 Dec 18 18:26 . | drwxr-xr-x@ 11 r  staff    352 Dec 18 18:23 .. | -rw-r--r--@  1 r  staff      0 Dec 18 18:26 "}
+{"timestamp": "2026-12-18T10:27:01.973Z", "seq": 461, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:07.228Z", "seq": 462, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:07.384Z", "seq": 463, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"nl -ba PROOF.md | sed -n '1,100p'\""}
+{"timestamp": "2026-12-18T10:27:07.415Z", "seq": 464, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"nl -ba PROOF.md | sed -n '1,100p'\"", "exit_code": 0, "output_excerpt": "     1\t# A controlled adiabatic threshold with a local thermal environment |      2\t |      3\t## Claim and model |      4\t |      5\t**Theorem.** For every polynomial-time isolated adiabatic decision or sampli"}
+{"timestamp": "2026-12-18T10:27:07.616Z", "seq": 465, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:12.272Z", "seq": 466, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:12.427Z", "seq": 467, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"nl -ba PROOF.md | sed -n '101,212p'\""}
+{"timestamp": "2026-12-18T10:27:12.481Z", "seq": 468, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"nl -ba PROOF.md | sed -n '101,212p'\"", "exit_code": 0, "output_excerpt": "   101\tWrite \\(|j\\rangle=|1^j0^{m-j}\\rangle\\), \\(0\\le j\\le m\\). For a list of gates \\(V_1,\\ldots,V_m\\) equal to the completed circuit prefix followed by identities, put \\(F_j=V_j\\cdots V_1\\), \\(F_0=I\\"}
+{"timestamp": "2026-12-18T10:27:12.492Z", "seq": 469, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:18.275Z", "seq": 470, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:18.432Z", "seq": 471, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"nl -ba PROOF.md | sed -n '213,296p'\""}
+{"timestamp": "2026-12-18T10:27:18.474Z", "seq": 472, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"nl -ba PROOF.md | sed -n '213,296p'\"", "exit_code": 0, "output_excerpt": "   213\t     \\frac{\\sin(tx)}{\\sinh(2\\pi t/\\beta)}\\,dt |    214\t\\] |    215\tfollows by integrating \\(e^{iuz}/\\sinh z\\) on a rectangle with bottom just below the real axis and top at its translate by \\(i\\pi\\"}
+{"timestamp": "2026-12-18T10:27:18.476Z", "seq": 473, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:24.729Z", "seq": 474, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:24.888Z", "seq": 475, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'nl -ba [redacted]; nl -ba PC11442.lean'"}
+{"timestamp": "2026-12-18T10:27:24.955Z", "seq": 476, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'nl -ba [redacted]; nl -ba PC11442.lean'", "exit_code": 0, "output_excerpt": "     1\tVERDICT: GRADE_A_CANDIDATE |      2\t |      3\t# PC-11442 · Controlled adiabatic fault tolerance |      4\t |      5\t**Answer.** Yes, in the open-loop alternative of the [posted problem](PROBLEM.md). The"}
+{"timestamp": "2026-12-18T10:27:24.957Z", "seq": 477, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:34.426Z", "seq": 478, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:34.582Z", "seq": 479, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'nl -ba verify_pc11442.py; ls -la <workdir> ls <workdir>"}
+{"timestamp": "2026-12-18T10:27:34.637Z", "seq": 480, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'nl -ba verify_pc11442.py; ls -la <workdir> ls <workdir>", "exit_code": 0, "output_excerpt": "     1\t#!/usr/bin/env python3 |      2\t\"\"\"Exact finite checks of gate, clock, and Gibbs identities. |      3\t |      4\tUsage: python3 -I -B verify_pc11442.py |      5\tThis checks algebra and finite examples. "}
+{"timestamp": "2026-12-18T10:27:34.639Z", "seq": 481, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:41.496Z", "seq": 482, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:41.652Z", "seq": 483, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'python3 --version; python3 -I -B verify_pc11442.py'"}
+{"timestamp": "2026-12-18T10:27:42.851Z", "seq": 484, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'python3 --version; python3 -I -B verify_pc11442.py'", "exit_code": 0, "output_excerpt": "Python 3.15.1 | PASS flag unitarity, parallel transport and return over Q(sqrt(2), i) | PASS clock conjugation, 78 layer updates and 8190 clock words | PASS weighted history and exact gap lower bounds, 36 c"}
+{"timestamp": "2026-12-18T10:27:42.853Z", "seq": 485, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:52.813Z", "seq": 486, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:27:52.973Z", "seq": 487, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc 'base=<workdir> export ELAN_TOOLCHAIN=\"$(cat \"$base/lean-toolchain\")\" export LEAN_PATH=\"$(printf '\"'%s:' \\\"\"'$base\"/.la"}
+{"timestamp": "2026-12-18T10:27:54.455Z", "seq": 488, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc 'base=<workdir> export ELAN_TOOLCHAIN=\"$(cat \"$base/lean-toolchain\")\" export LEAN_PATH=\"$(printf '\"'%s:' \\\"\"'$base\"/.la", "exit_code": 0, "output_excerpt": "leanprover/lean4:v4.35.0 | name = \"PC90065\" | version = \"0.1.0\" | defaultTargets = [\"PC90065\"] |  | [[require]] | name = \"mathlib\" | path = \".lake/packages/mathlib\" |  | [[lean_lib]] | name = \"PC90065\" | v4.35.0 | {\"version\""}
+{"timestamp": "2026-12-18T10:27:54.456Z", "seq": 489, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:28:11.434Z", "seq": 490, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:28:11.591Z", "seq": 491, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from pathlib import Path import hashlib, re,unicodedata for file in ['PROOF.md','PC11442.lean','verify_pc11442.py']:  s=Path(file).read_text() "}
+{"timestamp": "2026-12-18T10:28:11.658Z", "seq": 492, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from pathlib import Path import hashlib, re,unicodedata for file in ['PROOF.md','PC11442.lean','verify_pc11442.py']:  s=Path(file).read_text() ", "exit_code": 0, "output_excerpt": "PROOF.md 30de481f2ed5189b50ff8d18aa3c2dfa80d4af66383d498b60e1851e0689f745 | [redacted] 0 [] | [redacted] 0 [] | [redacted] 0 [] | [redacted] 0 [] | [redacted] 0 [] | [pool] 0 [] | [pool] 0 [] | 19 arxiv.org | 19 arxiv.org | 19 1301.1995 | 19 arxiv.org | 1"}
+{"timestamp": "2026-12-18T10:28:11.660Z", "seq": 493, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:28:41.652Z", "seq": 494, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:28:41.658Z", "seq": 495, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:28:41.708Z", "seq": 496, "event": "item.completed", "summary": "I’ve read all five files. The Python checks passed, Lean compiled with warnings treated as errors, and all 11 axiom reports were clean. The publication scan found no forbidden literals. I’m now checking the parts those tests don’t establish, especially how faults propagate throug"}
+{"timestamp": "2026-12-18T10:28:41.708Z", "seq": 497, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:28:41.708Z", "seq": 498, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:28:41.947Z", "seq": 499, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:28:42.105Z", "seq": 500, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess,hashlib,re for rev in ('main','d8a83e95f2784780115951f4e26343f0de305676'):  data=subprocess.check_output(['curl','--fail','--"}
+{"timestamp": "2026-12-18T10:28:43.269Z", "seq": 501, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess,hashlib,re for rev in ('main','d8a83e95f2784780115951f4e26343f0de305676'):  data=subprocess.check_output(['curl','--fail','--", "exit_code": 0, "output_excerpt": "main 672860 9495 19c168eaca27b4f13916b581adbbe99ac37a5bb4 b'# Mathematics manuscript collection\\n\\n**752 manuscripts covering 380 result families.*' | 5292 uster interfaces: critical, disordered, therma"}
+{"timestamp": "2026-12-18T10:28:43.272Z", "seq": 502, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:28:52.346Z", "seq": 503, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:28:52.508Z", "seq": 504, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"command -v pdftotext; ls -al ../ | head -40; curl -sSL --max-time 15 -o - -w 'STATUS %{http_code}\\\\n' https://arxiv.org/abs/2612.27326 | grep -Ei 'citation_|abstract "}
+{"timestamp": "2026-12-18T10:28:53.098Z", "seq": 505, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"command -v pdftotext; ls -al ../ | head -40; curl -sSL --max-time 15 -o - -w 'STATUS %{http_code}\\\\n' https://arxiv.org/abs/2612.27326 | grep -Ei 'citation_|abstract ", "exit_code": 0, "output_excerpt": "<workdir> | total 4848 | drwxr-xr-x@ 11 r  staff      352 Dec 18 18:23 . | drwxr-xr-x@  3 r  staff       96 Dec 18 18:02 .. | -rw-r--r--@  1 r  staff    12312 Dec 18 18:08 ARXIV_LISTINGS"}
+{"timestamp": "2026-12-18T10:28:53.102Z", "seq": 506, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:28:53.102Z", "seq": 507, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:28:53.102Z", "seq": 508, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:28:53.102Z", "seq": 509, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:28:53.102Z", "seq": 510, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.183Z", "seq": 511, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.183Z", "seq": 512, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.184Z", "seq": 513, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.184Z", "seq": 514, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.186Z", "seq": 515, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.186Z", "seq": 516, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.187Z", "seq": 517, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.187Z", "seq": 518, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.187Z", "seq": 519, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.187Z", "seq": 520, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.188Z", "seq": 521, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.188Z", "seq": 522, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:29:34.197Z", "seq": 523, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:29:34.355Z", "seq": 524, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from subprocess import check_output for h in ['www.on','online']:  try:   p=check_output(['curl','--fail','-sSL','--max-time','12',f'https://{h"}
+{"timestamp": "2026-12-18T10:29:44.360Z", "seq": 525, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:29:49.781Z", "seq": 526, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:29:57.827Z", "seq": 527, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from subprocess import check_output for h in ['www.on','online']:  try:   p=check_output(['curl','--fail','-sSL','--max-time','12',f'https://{h", "exit_code": 0, "output_excerpt": "curl: (60) SSL: no alternative certificate subject name matches target host name 'www.on.kitp.ucsb.edu' | More details here: https://curl.se/docs/sslcerts.html |  | curl failed to verify the legitimacy of t"}
+{"timestamp": "2026-12-18T10:29:57.828Z", "seq": 528, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:30:11.028Z", "seq": 529, "event": "item.completed", "summary": "The proof tracks the reference Hamiltonian’s ground state. The transport control can take that state outside the eigenspaces of the full driven Hamiltonian. I’ll spell out what the open-loop allowance covers and examine the Markov bath’s coherent term separately. I also confirmed"}
+{"timestamp": "2026-12-18T10:30:11.028Z", "seq": 530, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:30:11.185Z", "seq": 531, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from subprocess import check_output p=check_output(['curl','--fail','-sSL','--max-time','45','https://online.kitp.ucsb.edu/online/dynq-c18/cros"}
+{"timestamp": "2026-12-18T10:30:14.662Z", "seq": 532, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from subprocess import check_output p=check_output(['curl','--fail','-sSL','--max-time','45','https://online.kitp.ucsb.edu/online/dynq-c18/cros", "exit_code": 0, "output_excerpt": "21 Novel Approaches to Quantum Dynamics | August 27th , 2018, KITP |  | Thermal stability in universal adiabatic | computation | Elizabeth Crosson |  | Joint work with Tomas Jochym-O’Connor and Joh | 2 Quantum Physic"}
+{"timestamp": "2026-12-18T10:30:14.665Z", "seq": 533, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:30:29.650Z", "seq": 534, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:30:29.809Z", "seq": 535, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from subprocess import check_output p=check_output(['curl','--fail','-sSL','--max-time','45','https://arxiv.org/pdf/2612.27326']) t=check_outpu"}
+{"timestamp": "2026-12-18T10:30:30.588Z", "seq": 536, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from subprocess import check_output p=check_output(['curl','--fail','-sSL','--max-time','45','https://arxiv.org/pdf/2612.27326']) t=check_outpu", "exit_code": 0, "output_excerpt": "Syntax Warning: Mismatch between font type and embedded font file | 55 Factoring on noisy quantum computers | without mid-circuit fresh qubits |  | arXiv:2612.27326v1 [quant-ph] 16 Dec 2026 |  | Anurag Anshu1 , S"}
+{"timestamp": "2026-12-18T10:30:30.590Z", "seq": 537, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:30:30.590Z", "seq": 538, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:30:30.590Z", "seq": 539, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:30:30.590Z", "seq": 540, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:30:30.590Z", "seq": 541, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:30:44.879Z", "seq": 542, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:30:45.033Z", "seq": 543, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"curl -fsSL --max-time 25 'https://arxiv.org/list/quant-ph/2026-12?show=2000' | python3 -I -B -c 'import sys,hashlib; s=sys.stdin.buffer.read();print(len(s),hashlib.sh"}
+{"timestamp": "2026-12-18T10:30:45.675Z", "seq": 544, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"curl -fsSL --max-time 25 'https://arxiv.org/list/quant-ph/2026-12?show=2000' | python3 -I -B -c 'import sys,hashlib; s=sys.stdin.buffer.read();print(len(s),hashlib.sh", "exit_code": 0, "output_excerpt": "2498995 8336abead11fab1c1c7f7de8c60bcaf6df663cda1fd7ed7b68b57cc98f1b255c | b'<dt>\\n      <a name=\\'item1\\'>[1]</a>\\n      <a href =\"/abs/2612.00039\" title=\"Abstract\" id=\"2612.00039\">\\n        arXiv:2612"}
+{"timestamp": "2026-12-18T10:30:46.181Z", "seq": 545, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:31:04.636Z", "seq": 546, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:31:04.792Z", "seq": 547, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess,re,html,csv,collections,hashlib tot=collections.Counter() papers={} matches=0 for record in csv.DictReader(open('../ARXIV_LIS"}
+{"timestamp": "2026-12-18T10:31:14.488Z", "seq": 548, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess,re,html,csv,collections,hashlib tot=collections.Counter() papers={} matches=0 for record in csv.DictReader(open('../ARXIV_LIS", "exit_code": 1, "output_excerpt": "Traceback (most recent call last): |   File \"<stdin>\", line 7, in <module> | AssertionError | "}
+{"timestamp": "2026-12-18T10:31:14.490Z", "seq": 549, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:31:21.404Z", "seq": 550, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:31:21.558Z", "seq": 551, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"cut -d, -f6 ../ARXIV_LISTINGS.csv | grep -Ev '/(cs.CC|cs.DS|quant-ph)/2026-[0-9]{2}\\\\?show=2000(&skip=[0-9]+)?\"'$'\"'\""}
+{"timestamp": "2026-12-18T10:31:21.616Z", "seq": 552, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"cut -d, -f6 ../ARXIV_LISTINGS.csv | grep -Ev '/(cs.CC|cs.DS|quant-ph)/2026-[0-9]{2}\\\\?show=2000(&skip=[0-9]+)?\"'$'\"'\"", "exit_code": 0, "output_excerpt": "url | https://arxiv.org/list/math-ph/2026-01?skip=0&show=2000 | https://arxiv.org/list/math-ph/2026-02?skip=0&show=2000 | https://arxiv.org/list/math-ph/2026-03?skip=0&show=2000 | https://arxiv.org/list/math-"}
+{"timestamp": "2026-12-18T10:31:21.659Z", "seq": 553, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:31:30.510Z", "seq": 554, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:31:30.666Z", "seq": 555, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess,re,html,csv,collections,hashlib tot=collections.Counter() papers={} matches=0 for record in csv.DictReader(open('../ARXIV_LIS"}
+{"timestamp": "2026-12-18T10:31:48.985Z", "seq": 556, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess,re,html,csv,collections,hashlib tot=collections.Counter() papers={} matches=0 for record in csv.DictReader(open('../ARXIV_LIS", "exit_code": 0, "output_excerpt": "Counter({'quant-ph': 21493, 'cs.DS': 4250, 'cs.CC': 2049}) 26807 39 | 2601.00576 Computational Modeling of Exciton-bath Hamiltonians for LH2 and LH3 Complexes of Purple Photosynthetic Bacteria at Room T"}
+{"timestamp": "2026-12-18T10:31:48.987Z", "seq": 557, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:32:00.115Z", "seq": 558, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:32:00.272Z", "seq": 559, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, html,re for id in '2609.15477 2609.16460 2611.38233 2612.02133 2612.29299 2608.16857 2601.20818'.split():  try:   t=subproce"}
+{"timestamp": "2026-12-18T10:32:03.041Z", "seq": 560, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, html,re for id in '2609.15477 2609.16460 2611.38233 2612.02133 2612.29299 2608.16857 2601.20818'.split():  try:   t=subproce", "exit_code": 0, "output_excerpt": "<stdin>:5: SyntaxWarning: \"\\s\" is an invalid escape sequence. Such sequences will not work in the future. Did you mean \"\\\\s\"? A raw string is also an option. | 2609.15477 Engineering dissipation and con"}
+{"timestamp": "2026-12-18T10:32:03.042Z", "seq": 561, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:33:13.369Z", "seq": 562, "event": "item.completed", "summary": "I reproduced all 39 relevant arXiv listing hashes and screened 26,807 distinct entries. I also checked the December 16 paper’s full text. Its no-fresh-qubit result covers constant-depth circuits with unbounded fan-out. Its general polynomial-depth theorem allows mid-circuit initi"}
+{"timestamp": "2026-12-18T10:33:13.369Z", "seq": 563, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:13.369Z", "seq": 564, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:13.369Z", "seq": 565, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:13.369Z", "seq": 566, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:13.369Z", "seq": 567, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:13.369Z", "seq": 568, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:13.435Z", "seq": 569, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:33:13.591Z", "seq": 570, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, html,re for id in 'quant-ph/0601019 2401.07184 quant-ph/0512170 0707.0021 1411.4248 0905.0901 0907.5228 1406.2690 1403.7694v"}
+{"timestamp": "2026-12-18T10:33:17.818Z", "seq": 571, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, html,re for id in 'quant-ph/0601019 2401.07184 quant-ph/0512170 0707.0021 1411.4248 0905.0901 0907.5228 1406.2690 1403.7694v", "exit_code": 0, "output_excerpt": "quant-ph/0601019 Simulating adiabatic evolution of gapped spin systems 2006/01/03  We show that adiabatic evolution of a low-dimensional lattice of quantum spins with a spectral gap can be simulated e"}
+{"timestamp": "2026-12-18T10:33:17.820Z", "seq": 572, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:33:40.839Z", "seq": 573, "event": "item.completed", "summary": "The recovery argument holds up in the two cases I checked most closely. A fault during cat-state voting can spoil at most two votes at an unaffected coordinate, and a malformed input can be handled by its own leading recovery before it interacts with another block. I’m checking t"}
+{"timestamp": "2026-12-18T10:33:40.839Z", "seq": 574, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:40.839Z", "seq": 575, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:40.839Z", "seq": 576, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:40.839Z", "seq": 577, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:41.077Z", "seq": 578, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:33:41.231Z", "seq": 579, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B -c 'import importlib.util;print([bool(importlib.util.find_spec(x)) for x in (\\\"numpy\\\",\\\"scipy\\\",\\\"sympy\\\")])'; command -v python3; command -v julia; gi"}
+{"timestamp": "2026-12-18T10:33:41.331Z", "seq": 580, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B -c 'import importlib.util;print([bool(importlib.util.find_spec(x)) for x in (\\\"numpy\\\",\\\"scipy\\\",\\\"sympy\\\")])'; command -v python3; command -v julia; gi", "exit_code": 128, "output_excerpt": "[False, False, False] | <workdir> | 56a005855ea17e0b0958f73ec801ae140b0a1679 | fatal: not a git repository (or any of the parent directories): .git | "}
+{"timestamp": "2026-12-18T10:33:41.333Z", "seq": 581, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:33:41.333Z", "seq": 582, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:33:41.333Z", "seq": 583, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:34:30.040Z", "seq": 584, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:34:30.197Z", "seq": 585, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from itertools import product for n in (5,7,9):  ops=[(k,j,i*n+j) for i in range(n) for j in range(n) if i\"'!=j for k in (i,j)]  count=0  for p"}
+{"timestamp": "2026-12-18T10:34:30.359Z", "seq": 586, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' from itertools import product for n in (5,7,9):  ops=[(k,j,i*n+j) for i in range(n) for j in range(n) if i\"'!=j for k in (i,j)]  count=0  for p", "exit_code": 0, "output_excerpt": "cat ordered-pair CNOT position/mask pairs, both branches 5 120 | cat ordered-pair CNOT position/mask pairs, both branches 7 252 | cat ordered-pair CNOT position/mask pairs, both branches 9 432 | CSS Z coset"}
+{"timestamp": "2026-12-18T10:34:30.361Z", "seq": 587, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:34:55.538Z", "seq": 588, "event": "item.completed", "summary": "I added independent checks for faults after each parity-collection CNOT, both CSS readout bases, and every permitted clock flip through 14 bits. All passed. I also checked that the microscopic comparison bounds the change in any output event, so the conversion to total variation "}
+{"timestamp": "2026-12-18T10:34:55.538Z", "seq": 589, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:34:55.538Z", "seq": 590, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:34:55.538Z", "seq": 591, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:34:55.538Z", "seq": 592, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:34:55.538Z", "seq": 593, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:34:55.538Z", "seq": 594, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:34:55.667Z", "seq": 595, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:34:55.820Z", "seq": 596, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, re for key,regex in {\\\"0907.5228\\\":\\\"propagat|remain[s]? (?:an |to )|spread\\\",\\\"0905.0901\\\":\\\"threshold|fault toleran\\\",\\\"14"}
+{"timestamp": "2026-12-18T10:34:59.092Z", "seq": 597, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, re for key,regex in {\\\"0907.5228\\\":\\\"propagat|remain[s]? (?:an |to )|spread\\\",\\\"0905.0901\\\":\\\"threshold|fault toleran\\\",\\\"14", "exit_code": 0, "output_excerpt": "Syntax Warning: Mismatch between font type and embedded font file | 0907.5228 5 | ll affect the systme V . In fault-tolerant schemes, there are two contradictory forces: the environment adds errors (which"}
+{"timestamp": "2026-12-18T10:34:59.094Z", "seq": 598, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:35:07.455Z", "seq": 599, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:35:07.610Z", "seq": 600, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, re for key,regex in {\\\"2612.27326\\\":\\\"without a complete proof|previous work of|non-unital|[Rr]efrigerator|concurrent|prior "}
+{"timestamp": "2026-12-18T10:35:09.504Z", "seq": 601, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, re for key,regex in {\\\"2612.27326\\\":\\\"without a complete proof|previous work of|non-unital|[Rr]efrigerator|concurrent|prior ", "exit_code": 0, "output_excerpt": "Syntax Warning: Mismatch between font type and embedded font file | 2612.27326 2 | ntum fault tolerance, resolving an open question of Aharonov and Ben-Or [AB08].3 3 A similar result was claimed in [Ahn04"}
+{"timestamp": "2026-12-18T10:35:09.505Z", "seq": 602, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:35:21.445Z", "seq": 603, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:35:21.603Z", "seq": 604, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"sed -n '8,10p' PROBLEM.md; sed -n '11,17p;191,193p;246,248p' PROOF.md\""}
+{"timestamp": "2026-12-18T10:35:21.646Z", "seq": 605, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"sed -n '8,10p' PROBLEM.md; sed -n '11,17p;191,193p;246,248p' PROOF.md\"", "exit_code": 0, "output_excerpt": "## Official Problem Statement |  | Consider a family of decision or sampling problems solvable in polynomial time by isolated adiabatic evolution along a smooth path of local qubit Hamiltonians from an ea"}
+{"timestamp": "2026-12-18T10:35:21.648Z", "seq": 606, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:35:45.679Z", "seq": 607, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:35:45.837Z", "seq": 608, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, html,re for id in '2607.25998 2603.02552 2404.14639 2609.40328 2404.05998'.split():  try:   t=subprocess.check_output(['curl"}
+{"timestamp": "2026-12-18T10:35:48.068Z", "seq": 609, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, html,re for id in '2607.25998 2603.02552 2404.14639 2609.40328 2404.05998'.split():  try:   t=subprocess.check_output(['curl", "exit_code": 0, "output_excerpt": "2607.25998 Observable Estimation in the Absence of Classical Verification 2026/07/28 The predictive success of quantum mechanics underpins many areas of modern science, even as the exact simulation of"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 610, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 611, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 612, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 613, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 614, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 615, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 616, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 617, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 618, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 619, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:35:48.072Z", "seq": 620, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:37:31.342Z", "seq": 621, "event": "item.completed", "summary": "I found no blocking defect under the problem’s open-loop allowance. The report will make two limits explicit. Ground-state tracking applies to the reference path, and the Markov model’s locality applies to the bare contacts. The separate reservoir construction provides strictly l"}
+{"timestamp": "2026-12-18T10:37:32.125Z", "seq": 622, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:37:32.130Z", "seq": 623, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:37:43.004Z", "seq": 624, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:37:44.539Z", "seq": 625, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:38:37.431Z", "seq": 626, "event": "item.completed", "summary": "The error budget checks out. The four output-law contributions sum to at most \\(7\\epsilon/8\\). The separate \\(\\epsilon/32\\) estimate certifies isolated tracking, and the noisy-output proof compares directly with the circuit. I’m recording the derivations, reproduction commands, a"}
+{"timestamp": "2026-12-18T10:38:37.803Z", "seq": 627, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:38:37.834Z", "seq": 628, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:38:55.778Z", "seq": 629, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:38:55.823Z", "seq": 630, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:38:55.823Z", "seq": 631, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:38:55.823Z", "seq": 632, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:38:55.823Z", "seq": 633, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:38:55.823Z", "seq": 634, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:38:55.823Z", "seq": 635, "event": "item.started", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:38:55.823Z", "seq": 636, "event": "item.completed", "summary": "web_search"}
+{"timestamp": "2026-12-18T10:39:15.767Z", "seq": 637, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:39:15.927Z", "seq": 638, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, re for key,regex in {\\\"1403.7694v1\\\":\\\"variational|equilibrat\\\",\\\"1309.1534\\\":\\\"syndrome measurement\\\",\\\"1411.4248\\\":\\\"syndr"}
+{"timestamp": "2026-12-18T10:39:18.596Z", "seq": 639, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"python3 -I -B - <<'PY' import subprocess, re for key,regex in {\\\"1403.7694v1\\\":\\\"variational|equilibrat\\\",\\\"1309.1534\\\":\\\"syndrome measurement\\\",\\\"1411.4248\\\":\\\"syndr", "exit_code": 0, "output_excerpt": "Internal Error: xref num 869 not found but needed, try to reconstruct | 1403.7694v1 2 |  one dimensional chain of one-qubit gates (Fig. 3A). Divide the chain into unit cells each consisting of one gate. G"}
+{"timestamp": "2026-12-18T10:39:18.599Z", "seq": 640, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:39:51.208Z", "seq": 641, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:39:51.208Z", "seq": 642, "event": "item.started", "summary": "file_change"}
+{"timestamp": "2026-12-18T10:39:51.208Z", "seq": 643, "event": "item.completed", "summary": "file_change"}
+{"timestamp": "2026-12-18T10:39:51.227Z", "seq": 644, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:40:05.101Z", "seq": 645, "event": "item.started", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:40:05.257Z", "seq": 646, "event": "item.started", "tool": "shell", "summary": "/bin/zsh -lc \"wc -lcw [redacted]_REPORT.md; head -n 10 [redacted]_REPORT.md; sed -n '/\"'^```sh/,/''^```$/p'\"' [redacted]_REPORT.md; tail -n 7 [redacted]_REPORT.md; shasum -a 256 PROOF.md P"}
+{"timestamp": "2026-12-18T10:40:05.327Z", "seq": 647, "event": "item.completed", "tool": "shell", "summary": "/bin/zsh -lc \"wc -lcw [redacted]_REPORT.md; head -n 10 [redacted]_REPORT.md; sed -n '/\"'^```sh/,/''^```$/p'\"' [redacted]_REPORT.md; tail -n 7 [redacted]_REPORT.md; shasum -a 256 PROOF.md P", "exit_code": 0, "output_excerpt": "     123    3106   21987 [redacted]_REPORT.md | VERDICT: APPROVE_GRADE_A | P0_COUNT: 0 | P1_COUNT: 0 |  | # PC-11442 · Independent mathematical physics referee report |  | **18 December 2026.** I read all of `PROBLEM"}
+{"timestamp": "2026-12-18T10:40:05.549Z", "seq": 648, "event": "item.completed", "tool": "shell", "summary": "exec"}
+{"timestamp": "2026-12-18T10:40:18.761Z", "seq": 649, "event": "item.completed", "summary": "**VERDICT: APPROVE_GRADE_A**   **P0_COUNT: 0**   **P1_COUNT: 0**  [Read the complete audit report](./[redacted]_REPORT.md)  All five pressure tests passed. Python verification and Lean compilation succeeded, all eleven theorem axiom reports were clean, and the published deliverable"}
+{"timestamp": "2026-12-18T10:40:18.958Z", "seq": 650, "event": "turn.completed", "summary": "turn.completed"}

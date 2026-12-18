@@ -1,0 +1,22 @@
+=== python3 -I -B verify_pc11442.py ===
+PASS flag unitarity, parallel transport and return over Q(sqrt(2), i)
+PASS clock conjugation, 78 layer updates and 8190 clock words
+PASS weighted history and exact gap lower bounds, 36 cases
+PASS KMS and stationarity, 41 cases
+PASS cat words and single-voter fault cases, (672, 2084)
+PASS CSS single-site syndromes, 46 and fault counts, 40
+PASS negative controls
+
+=== sh check_lean.sh ===
+'ThermalTransport.balance_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTransport.storage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTransport.release' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTransport.kms' does not depend on any axioms
+'ThermalTransport.gibbs_fixed' does not depend on any axioms
+'ThermalTransport.transport' depends on axioms: [propext, Quot.sound]
+'ThermalTransport.projector_flow' depends on axioms: [propext, Quot.sound]
+'ThermalTransport.logistic_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTransport.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTransport.bad_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalTransport.suppression' depends on axioms: [propext, Classical.choice, Quot.sound]
+
